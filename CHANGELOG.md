@@ -14,6 +14,13 @@ Release candidate for Umbraco 19.
   uSync.Forms.Complete against `@jumoo/usync-publisher-assets` 19.0.0-rc1, both from
   npmjs.org.
 
+## 17.2.1 - 2026-11-19
+
+### Changed
+
+- The backoffice client is now built with vite 8.3.8 (up from 8.3.2). Nothing changes
+  in how uSync.Forms behaves.
+
 ## 18.1.0 - 2026-10-07
 
 ### Upgrading
