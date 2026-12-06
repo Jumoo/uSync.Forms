@@ -17,9 +17,9 @@
       },
       "Umbraco.Cms": {
         "type": "Direct",
-        "requested": "[19.0.0-rc1, )",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "oi+5i5tVfmQ1StV00n6R1nl6Y4yzMMUFyh0ZlPpU9U1bdGHkYsK52STiWMPGHCbNt/yerrRo0QYOeNmBQTPlvQ==",
+        "requested": "[19.0.0-rc3, )",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "k9hvhDHI35l95ZPjsnGOQT/RlSdyFFQsGQhZ/usfyr3e8V1o+EHQ85dokvyBvKZNdclW6HlwdrD+sp7BdEsLJg==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -38,15 +38,7 @@
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.0",
           "Microsoft.EntityFrameworkCore.Sqlite": "11.0.0",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -70,23 +62,21 @@
           "SixLabors.ImageSharp.Web": "4.0.2",
           "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "System.Security.Cryptography.Xml": "11.0.0",
-          "Umbraco.Cms.Imaging.ImageSharp": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Persistence.EFCore.SqlServer": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Persistence.EFCore.Sqlite": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Persistence.SqlServer": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Persistence.Sqlite": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Search.Provider.Examine": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Targets": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Imaging.ImageSharp": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Persistence.EFCore.SqlServer": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Persistence.EFCore.Sqlite": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Persistence.SqlServer": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Persistence.Sqlite": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Search.Provider.Examine": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Targets": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.DevelopmentMode.Backoffice": {
         "type": "Direct",
-        "requested": "[19.0.0-rc1, )",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "GKZQdIK2L4d2hDLt5jB0mjOBLIyjzmEwE+aAS/LkZs3d7pDEORyuhcIZdB6SJtwTZPAeQw4MYAn3PHkK5Lg81w==",
+        "requested": "[19.0.0-rc3, )",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "MTcgWJXGLHbChccyxLUebA4ljR4JOKbAWQHbLqCOmHko+ADYEg1R2yTyICirBUoQ2ee26jULtuR3K2EGvZJXpQ==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -99,15 +89,7 @@
           "Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation": "11.0.0",
           "Microsoft.CodeAnalysis.CSharp": "5.9.0",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -125,8 +107,7 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Web.Common": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Web.Common": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
@@ -143,15 +124,15 @@
       },
       "uSync": {
         "type": "Direct",
-        "requested": "[19.0.0-rc1, )",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "IZA66YqNxKz2btuL38zU49Ti48jlgByyV6UWec0OdM5wr3uidWOFjNATJKtDgjRZJmZJ4waN/tS4YR3D1CzEBA==",
+        "requested": "[19.0.0-rc3, )",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "uaW/fInfuef249QgHLRWN4V69H+/D69fBuslbBmaL0py5zLrum4EKHfLIR+5VFgUcpYtE4K8N0bm2EWWMgDFqw==",
         "dependencies": {
-          "uSync.BackOffice": "19.0.0-rc1",
-          "uSync.BackOffice.Targets": "19.0.0-rc1",
-          "uSync.Backoffice.Management.Api": "19.0.0-rc1",
-          "uSync.Backoffice.Management.Client": "19.0.0-rc1",
-          "uSync.History": "19.0.0-rc1"
+          "uSync.BackOffice": "19.0.0-rc3",
+          "uSync.BackOffice.Targets": "19.0.0-rc3",
+          "uSync.Backoffice.Management.Api": "19.0.0-rc3",
+          "uSync.Backoffice.Management.Client": "19.0.0-rc3",
+          "uSync.History": "19.0.0-rc3"
         }
       },
       "Asp.Versioning.Abstractions": {
@@ -289,8 +270,8 @@
       },
       "Jumoo.Json": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "X42hxLv4LJp25FtuZuW6ZrkaQpt2/xurBrwahnZrVaa9MmjdUefScdXtCrMBTqwHn+R5aMBXTrxmS3B2hgl0QQ==",
+        "resolved": "19.0.0-rc2",
+        "contentHash": "MUUZByuCsj6Vwey9nXnrESjBRzkL9wIYSz6P5c+5UNzU/PdAhL4rwie6VDZxVMrp8nO278COyOdNvNXbXHOVRg==",
         "dependencies": {
           "Umbraco.Cms.Web.Common": "19.0.0-rc1"
         }
@@ -436,7 +417,6 @@
         "resolved": "11.0.0",
         "contentHash": "B5nHzRjpd5BhKN1ijqc2X4QVuQCCbQAWL/q3wpJgUBZou60IT0wgi1eiU3fF/DAj21RgBHXYAVNCV/AJ9y1GKw==",
         "dependencies": {
-          "Microsoft.Extensions.Hosting": "11.0.0",
           "Microsoft.OpenApi": "[3.11.0, 4.0.0)"
         }
       },
@@ -557,9 +537,7 @@
         "contentHash": "1zGKYhZMHG9gIfC89cC2QKM6DpNotDglm+UzYEV9dAWyLwJI8kLx+yfjAQVpC83iUzvr9y+1HJ0HZ8cOaosBXA==",
         "dependencies": {
           "Microsoft.EntityFrameworkCore.Abstractions": "[11.0.0, 12.0.0-a)",
-          "Microsoft.EntityFrameworkCore.Analyzers": "[11.0.0, 12.0.0-a)",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0"
+          "Microsoft.EntityFrameworkCore.Analyzers": "[11.0.0, 12.0.0-a)"
         }
       },
       "Microsoft.EntityFrameworkCore.Abstractions": {
@@ -577,9 +555,7 @@
         "resolved": "11.0.0",
         "contentHash": "yGS+J269mYUl8V17rHWaeFDySoUnGdiugIzszlNZr0F2+JirFatQyw2s2He92wyYIuy/Y3Yv3QLdq/HdTSj7cA==",
         "dependencies": {
-          "Microsoft.EntityFrameworkCore": "[11.0.0, 12.0.0-a)",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0"
+          "Microsoft.EntityFrameworkCore": "[11.0.0, 12.0.0-a)"
         }
       },
       "Microsoft.EntityFrameworkCore.Sqlite": {
@@ -588,9 +564,7 @@
         "contentHash": "12olimxsnuTo+9jsQvbS9fF/FXUhW7AHaXFcK/TgpND3Ki53CBvXnvT+AnPnk6d6f02D5NBdmBcZzfAynBgkRw==",
         "dependencies": {
           "Microsoft.EntityFrameworkCore.Sqlite.Core": "[11.0.0, 12.0.0-a)",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
           "Microsoft.Extensions.DependencyModel": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
           "SQLitePCLRaw.bundle_e_sqlite3": "3.0.5",
           "SQLitePCLRaw.core": "3.0.5"
         }
@@ -602,9 +576,7 @@
         "dependencies": {
           "Microsoft.Data.Sqlite.Core": "[11.0.0, 12.0.0-a)",
           "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 12.0.0-a)",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
           "Microsoft.Extensions.DependencyModel": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
           "SQLitePCLRaw.core": "3.0.5"
         }
       },
@@ -614,9 +586,7 @@
         "contentHash": "jLzDl9VbMRPQGKddrNWCL7xS7S4xjvIwgwI1jQ+qbiDWiKiXXvn4Isj8L1CoiwoNZlKLuxeORj5HfPzn6UJJNw==",
         "dependencies": {
           "Microsoft.Data.SqlClient": "7.1.1",
-          "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 12.0.0-a)",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0"
+          "Microsoft.EntityFrameworkCore.Relational": "[11.0.0, 12.0.0-a)"
         }
       },
       "Microsoft.Extensions.AmbientMetadata.Application": {
@@ -627,81 +597,12 @@
       "Microsoft.Extensions.Caching.Hybrid": {
         "type": "Transitive",
         "resolved": "11.0.0",
-        "contentHash": "SB0COfE5ZlYNouaQicXTFp4rcLNkNjTcstFdUvqEVERYIh5amqXuDsl7yblotT5Am9XXlAjmLKP9SLBz0VYJAA==",
-        "dependencies": {
-          "Microsoft.Extensions.Caching.Memory": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Caching.Memory": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "w0nn5qRLxZC2T3sSmXj5PhrBFpGFCSFxg7E/zBi4lne0wZcZPY8of3qQDowqGobMZ3PW5qJnM1Q8fmGjL2B6Iw=="
+        "contentHash": "SB0COfE5ZlYNouaQicXTFp4rcLNkNjTcstFdUvqEVERYIh5amqXuDsl7yblotT5Am9XXlAjmLKP9SLBz0VYJAA=="
       },
       "Microsoft.Extensions.Compliance.Abstractions": {
         "type": "Transitive",
         "resolved": "10.8.0",
         "contentHash": "7I0DXMTCqpXpXg+SLLDlfedtv6DN5Lgiv+PR3MclzqKPOHNB17YP42KMNI61ckSrffh0xsuIqQyCIjvWc6vUuw=="
-      },
-      "Microsoft.Extensions.Configuration": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "VQS/GkFU9oLQmXZv0AR/zluF0YAbEAoUQ5aYMqcRc2TWeKa6m2AjInAOnDhCcoWI5a6LQUCzTcl8B3DZZaPZLg=="
-      },
-      "Microsoft.Extensions.Configuration.Binder": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "3eoaKF4Stat1PSN+KFwqmy04sM9DwGuHM1o1lHwuNFM/TqwQ+PCIvaQHS4lcT3kJl5rwvDK4w/rIlR0wc024eQ==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Configuration.CommandLine": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "CQiIl05oA1jGjuPTWzJ8TDydEUJHk0L6FmiWfCDfsAul3N3F2esPqh2ukwkdGCwkh7i+3st3HfpHQoGxbd8bJQ==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Configuration.EnvironmentVariables": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "Cctea20Fzc9Rc1zx6QYhvu9NJJHv8mUGUmWEtKkA0Tz4JQKReSKugVYi/sHuxXG1IndFSybG6cWC06DvGgs+mA==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Configuration.FileExtensions": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "ViBZDt2Y7TfVIxiWG5HKfP1KHTzsxn7a31ikZSg/1mdOfGyGAPj278v63NOU+n4UqvaOR43t9MOCUfadSohjQA==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Configuration.Json": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "WsNcEnVlq43lXBHAXtQg1b7job819SUf9BPtJrq44vhthL9Ijl2mkRBx5L3hIU1p2AN+wiRg47yhYj+vQxEgeQ==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0",
-          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Configuration.UserSecrets": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "O+nOpNgplvFmnaHrehoyRkL0x/IuXLDjo1kzp2hmU4Vbxl2MEunOx2mYY5k1CH9wYVQAz0F466P756IBtHzEcQ==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.DependencyInjection": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "KygQMITBDDPXw7+AAgdwQvVAaTXuDsc1iCAuvhO73ERxKX+d92cdbgZmpoYF7DIUq2hfs/yO2KD87uIreRy3MA=="
       },
       "Microsoft.Extensions.DependencyInjection.AutoActivation": {
         "type": "Transitive",
@@ -713,77 +614,15 @@
         "resolved": "11.0.0",
         "contentHash": "K6M9zulTQ3OU0myKAcBb/Gbfw/aTKa3wlxyDhwfOmT7Wavoxe0lzAkeDjS5+/1dqcgGDUZtIykJIo3T4W7zKbQ=="
       },
-      "Microsoft.Extensions.Diagnostics": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "tX8piU+KbYHXIf5F70leczIWwtTkPKhyjRqjbo6D2uTA1PwrhcMD+Ls7rzqSMkx1U3osyrD4/kCrZeF13Lkgnw==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0"
-        }
-      },
       "Microsoft.Extensions.Diagnostics.ExceptionSummarization": {
         "type": "Transitive",
         "resolved": "10.8.0",
         "contentHash": "tXmzwQeWgiycaLOtvSFnz0TPkJxXTyZrkwSVPTr83FgSiMj3BD/8eIbvrpGi5rzc2AgfKyegKo1ntJlJFey1Zg=="
       },
-      "Microsoft.Extensions.FileProviders.Abstractions": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "e3NvNYCuKZ42qlNCryuSmo+xxlhBZeS2Sh5sIPCn+wRSHc0F9N8oAC+r0ki1Yh/KMfw4H6KLh4p9u4TGWye7fw=="
-      },
       "Microsoft.Extensions.FileProviders.Embedded": {
         "type": "Transitive",
         "resolved": "11.0.0",
-        "contentHash": "oEAGGta0lOG28Puez9be7pcsf+138MrEqN7UNlC/S/HKVj7L0iZtUyfS1hpAKnFmqwmAUgAzyU0CU7cXrlyAiQ==",
-        "dependencies": {
-          "Microsoft.Extensions.FileProviders.Abstractions": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.FileProviders.Physical": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "lHezhjI8zoTpltXwNy6QMr4/6lIhbXsAYZnCrgRDNNzMHCKvh+x95mkBVXLMzs8axrw7J5Cy21K8lM5YHCfgAw==",
-        "dependencies": {
-          "Microsoft.Extensions.FileSystemGlobbing": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.FileSystemGlobbing": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "Ycwu/y22NK/ZyJpaFRJc4FB88mjOnsttk2AVHaKgEeShq0vodXZ4FJErpMM2Jju3r3t/2VYWrcHuIxj3ZT/aow=="
-      },
-      "Microsoft.Extensions.Hosting": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "LdeOXnM83/KIGJjS+P4UgbCMLyVC3iFPy00PsbKXxmHATRjSoV4u7V2iWjYVVpUXOYHaM32gARi56/buUqnhCQ==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0",
-          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
-          "Microsoft.Extensions.Configuration.CommandLine": "11.0.0",
-          "Microsoft.Extensions.Configuration.EnvironmentVariables": "11.0.0",
-          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.Configuration.UserSecrets": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
-          "Microsoft.Extensions.Diagnostics": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Logging.Configuration": "11.0.0",
-          "Microsoft.Extensions.Logging.Console": "11.0.0",
-          "Microsoft.Extensions.Logging.Debug": "11.0.0",
-          "Microsoft.Extensions.Logging.EventLog": "11.0.0",
-          "Microsoft.Extensions.Logging.EventSource": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Http": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "Pa5xJYtE5weFzv8sRwei1yvqCc05PareJABDtUSigzyj0xmrnG7ZU5VBy0hf5tgh7HN3/psGiOQouw5PLaQD8w==",
-        "dependencies": {
-          "Microsoft.Extensions.Diagnostics": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0"
-        }
+        "contentHash": "oEAGGta0lOG28Puez9be7pcsf+138MrEqN7UNlC/S/HKVj7L0iZtUyfS1hpAKnFmqwmAUgAzyU0CU7cXrlyAiQ=="
       },
       "Microsoft.Extensions.Http.Diagnostics": {
         "type": "Transitive",
@@ -810,73 +649,6 @@
           "Microsoft.Extensions.Http.Diagnostics": "10.8.0",
           "Microsoft.Extensions.Resilience": "10.8.0"
         }
-      },
-      "Microsoft.Extensions.Logging": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "zsse8MOgo0bj2KAEsSkg9WtNAfZbHbTlGeqfhy5PGozomM3zQM0XzumSQzQ0451IWNSJWLqYaSIQEpCi2j1sCA==",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Logging.Configuration": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "zI04chEUw5Z14Jtfq4gWq/D3nnvWTqu1RMhdEMQb+gyRmMMNmeaBGL6kKvSNJ/C+lbsvhThKzYBjzdmhGn4rHg==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "11.0.0",
-          "Microsoft.Extensions.Configuration.Binder": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Logging.Console": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "V4f0ON4Sg7j70MYeVb5hZn7Szmn0va2OfTgCqWdHkDoxaf9IyKNlKSCAEfGOS7ualCp+q7WbA6C2++svrzPziQ==",
-        "dependencies": {
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Logging.Configuration": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Logging.Debug": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "HPSW9js0C8PZUVG9Vl6mZXQyNIF/YDov99OwpTYHzTjIIa57QFRRoQW3sKCzVEGaIAEz++mErAF6IgVlf+Cw0g==",
-        "dependencies": {
-          "Microsoft.Extensions.Logging": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Logging.EventLog": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "SV2ntogzRxqDLxkYZMdfpRGMTn+yp7LsJjrlTx2lQLYRp2OZstkkfR6RqfKKXGIcbLwbUSoDjLpwdyXEH/uK7Q==",
-        "dependencies": {
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Logging.Configuration": "11.0.0",
-          "System.Diagnostics.EventLog": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Logging.EventSource": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "rA2de438tUBJkZ44nVTmZxQYpt4NQ/wGkQJzA593IBYRVc2yNRCN0GoIdnXWW/MkKzoxYsGxHuASHnAUy5JL/g==",
-        "dependencies": {
-          "Microsoft.Extensions.Logging": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Options.ConfigurationExtensions": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "s4JrxDPwxk8pE6LFVj+M5TrDHxOVIoCnQBy5lexs5uAYeggPYwAc/pSDNgVuZN14pCmZGCInygI/2ylCdLYShw==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration.Binder": "11.0.0"
-        }
-      },
-      "Microsoft.Extensions.Options.DataAnnotations": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "qfBLNujVonPnJ07emPvup6ncY8LS8JqrV7qm/Ig4UMrQBGhL/1ZFnwq+l692JoKkQI7fuUrck3c1e2sxTBE4bQ=="
       },
       "Microsoft.Extensions.Resilience": {
         "type": "Transitive",
@@ -1513,11 +1285,6 @@
           "System.Security.Cryptography.ProtectedData": "9.0.18"
         }
       },
-      "System.Diagnostics.EventLog": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "lKore9DXE1q8o6ss6/M7++xBpn2FMS0axaAypBspYLqY5OT1ZRPLzFGwF18l61aXfXTPpwkx5tYh4zMUHoAv/g=="
-      },
       "System.IdentityModel.Tokens.Jwt": {
         "type": "Transitive",
         "resolved": "8.16.0",
@@ -1550,23 +1317,10 @@
         "resolved": "10.0.1",
         "contentHash": "BZC4mhdL569AXV56ep9YO6ShjhxFXGP7SwVX0Bc/e0dJPWnS6aBEXZJXqh64RVx8HquqWHkJUINBydLRQ1yq0g=="
       },
-      "System.Security.Cryptography.Pkcs": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "G8mTjSWrwaPJ2bJRbKuI4ZqdKUYcANK0KtNH3s8/va3nXiF/Pk/yhv2R17rv5PBKJO5+ZXDyhTnZXh0W9v0J8w=="
-      },
       "System.Security.Cryptography.ProtectedData": {
         "type": "Transitive",
         "resolved": "9.0.18",
         "contentHash": "1/iz9Eex1TBMYdAk+m3igaMvL+nk+rY1EqL6u93an/j1ghxmB24vGOKXkVFy3NSPA39s1H/+SNoK257tHoXoLA=="
-      },
-      "System.Security.Cryptography.Xml": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "RfXWeKcljjYZx5l/4i+6V4G8jP690jbHDhg4Wa/tNdNWvXn/c0WyyQySbpYLTuXB0fqzfttPoBCWMc8DFJNQzA==",
-        "dependencies": {
-          "System.Security.Cryptography.Pkcs": "11.0.0"
-        }
       },
       "Umbraco.Analytics.UI": {
         "type": "Transitive",
@@ -1578,8 +1332,8 @@
       },
       "Umbraco.Cms.Api.Common": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "70NSi2FrtxxzceN94zPNnYZtvKSE/N8rQhu3GChpS2IRbssfa5DPr66iRX/CVTwC0++7biij7Py8OR1evjsa8w==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "va6oYYZ9kHrmRytRh+oC8iY0KJ7drrvmqzKDwd8fvYyPA1VKBrkrU1uszYSMqoGXc9J+sVTEXkancllLJ+j8hw==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -1611,15 +1365,15 @@
           "Serilog.Sinks.Map": "2.0.0",
           "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1",
           "System.Linq.Async": "7.0.1",
-          "Umbraco.Cms.Core": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Web.Common": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Core": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Web.Common": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Api.Delivery": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "7R0PP8R85B1cZjwXU4jPbYw7Z0inlfZgPZWZH7mXXHNRwGCkw8wH4sPGcrDJmA/KHDfK/KJV3kzG5gweIHaqsg==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "V0XlkeKmCmChqNXucBrM6kSZmL5WidhMMLfJ5NpSKCjs1D9fjf8Sg6+QZLF9A4u69oY46hVDg/A43/EPAqtr+Q==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -1631,15 +1385,7 @@
           "MessagePack": "3.1.12",
           "Microsoft.AspNetCore.OpenApi": "11.0.0",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -1659,18 +1405,16 @@
           "Serilog.Sinks.Map": "2.0.0",
           "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "System.Security.Cryptography.Xml": "11.0.0",
-          "Umbraco.Cms.Api.Common": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Search.Core": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Web.Common": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Api.Common": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Search.Core": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Web.Common": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Api.Management": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "hQUJRR/2xucMpz/9a7EaIY89XUHv9Pb6I6Nw0S4uBNqlp621zcYpJHiTbiQs0GrQMgnWU1JUZhmZMk7Jq9lUfQ==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "NdAdquMD5iPYw90SLLL89pPlF/vJr42NqzJ9l7k5TkiX4mupqlgYAAfFDLO2PEz78lOin4S65W2xUILhwxUTNQ==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -1682,15 +1426,7 @@
           "MessagePack": "3.1.12",
           "Microsoft.AspNetCore.OpenApi": "11.0.0",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -1710,32 +1446,24 @@
           "Serilog.Sinks.Map": "2.0.0",
           "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "System.Security.Cryptography.Xml": "11.0.0",
-          "Umbraco.Cms.Api.Common": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Infrastructure": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.PublishedCache.HybridCache": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Api.Common": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Infrastructure": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.PublishedCache.HybridCache": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Core": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "q1M93IhpNDphTTJPqOsSbaJAQ/XorFM0bWekotJOgw0mAyofO26WqqZ8iNJDpPTg38HAyPIz7f0oc4+uz2b0aA==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "+CdWkgo00vr46RvupJM70Mt5bwtNjutjEurbXsPANn8iVtacVSprygQN07XDWRRayZPPSbpUMv/xbhz3jApzIQ==",
         "dependencies": {
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0"
+          "Microsoft.Extensions.FileProviders.Embedded": "11.0.0"
         }
       },
       "Umbraco.Cms.Imaging.ImageSharp": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "yyIDtC0PXhLQY7I+LV5AKZUqs+Tc8uz/XGcjvc7qaNpTgoZUCjmtDbDMtW68NJ6JN6E7RRer0vSe31htg0Fu7w==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "K/YDXGBoTMzTau5+RFfyV6j3n/NNoY9/b9D/MnQ3apKVsnlH24/FOYj89EzqB1+W63QlEyRwteXprZxJvR2FxQ==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -1746,15 +1474,7 @@
           "Markdig": "1.5.1",
           "MessagePack": "3.1.12",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -1774,28 +1494,19 @@
           "SixLabors.ImageSharp": "4.1.3",
           "SixLabors.ImageSharp.Web": "4.0.2",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Web.Common": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Web.Common": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Infrastructure": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "n0GS29vtkXxpy2v1uxrf7FNMFuEh01Zux6ImdGQmfbDuzZM3ilaXfrtFADd9s3woydQ6kzKCs4dABpp8okPzIw==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "uOwXlzxxdWfQNTO9o7E/ZhArf52LGDa9shhdBWcVuGWkLydAAE9n4z2H8RZdpkGHJsfs8AGO3DS67Ww4wGpXQQ==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "MailKit": "4.18.2",
           "Markdig": "1.5.1",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "OpenIddict.Abstractions": "7.7.2",
@@ -1811,15 +1522,14 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Core": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Core": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Persistence.EFCore": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "RF2Qu3YiUkYXFyaMThWdaxj+rw2Si372PTn+rZT38E2on+oiPvMjauGmW4UQ0vHUL3PCiHX2ssw4bISfEJKsiA==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "5kpiG4eX3aTIwwFKpJ7VsanxhKMpNXKtgU0MPbb6k7ZMUTwCl23q0RcJfXQhYn0b4qlr0YM1/yAQXKjEvHZNBw==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "MailKit": "4.18.2",
@@ -1827,15 +1537,7 @@
           "Microsoft.Data.SqlClient": "7.1.1",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.0",
           "Microsoft.EntityFrameworkCore.Sqlite": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "OpenIddict.Abstractions": "7.7.2",
@@ -1852,16 +1554,15 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Core": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Infrastructure": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Core": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Infrastructure": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Persistence.EFCore.Sqlite": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "v7v+OdY1jIlOUo2TNXQPOC9ee+RRI4Bj9J4IXui3HSeakx6G8dxvU4E3yLstdQavVbmmZTQiNPcKWof1F2ZSxQ==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "7EGtCGSfkdc8u/bOv4OUcMK+CQsGp5dh5lrR1GgqZ2SlkfxPPNZMCtRSvxZmxIuPKb1wbHxYj3165MttZXY+PA==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "MailKit": "4.18.2",
@@ -1869,15 +1570,7 @@
           "Microsoft.Data.SqlClient": "7.1.1",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.0",
           "Microsoft.EntityFrameworkCore.Sqlite": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "OpenIddict.Abstractions": "7.7.2",
@@ -1894,15 +1587,14 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Persistence.EFCore": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Persistence.EFCore": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Persistence.EFCore.SqlServer": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "zYyHoNTPJfbtb0JEOgTMPDRXBatg5Eg3DkRBtFphhJn61Pd7nmVNsiDvWhVK4i94kPPyuE5/1Z+MYPl4XKzyhA==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "VJ7JVV3eMwROCxnNCga9Hlx2sgykk0SOLNaWtI49yaY48uNMXELPjn/sMAaDSlH6J0HftB2RNVKZvwJKfBugug==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "MailKit": "4.18.2",
@@ -1911,15 +1603,7 @@
           "Microsoft.Data.SqlClient.Extensions.Azure": "7.1.1",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.0",
           "Microsoft.EntityFrameworkCore.Sqlite": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "OpenIddict.Abstractions": "7.7.2",
@@ -1936,29 +1620,20 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Persistence.EFCore": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Persistence.EFCore": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Persistence.Sqlite": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "PKFsLTkmAmRoAEEk45Vftb7beUQojTCoyw04WrcHpxzoNHtwfAz7kxnrESQbOJ3wAYttM/GMxZXxMSHpCY86xQ==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "Qt/WVMdtSb93qkFm8AN/sL2wNQ6EqmUU5XwMZohRgPFU5yOop9UW2Sco7dz0KskfyhWo9LUpHP+sIL6s5MmHPw==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "MailKit": "4.18.2",
           "Markdig": "1.5.1",
           "Microsoft.Data.Sqlite": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "OpenIddict.Abstractions": "7.7.2",
@@ -1974,30 +1649,21 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Infrastructure": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Infrastructure": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Persistence.SqlServer": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "GzLeHV2UTJVO6Gz/4PW5zIf0vyB2xNgREOEfhrJqbMyiRJV5i8jTXwwNVKQdxVZvuAm7f6niWalW/cmnM8ePXA==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "r/kr7SlbARCLnyopvHujTFpgRbDt8wxoZFwHnry59USDaN/EtsqAEx+5P7u9NJAPxPN81c60hWYdqKgMBd5+xw==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "MailKit": "4.18.2",
           "Markdig": "1.5.1",
           "Microsoft.Data.SqlClient": "7.1.1",
           "Microsoft.Data.SqlClient.Extensions.Azure": "7.1.1",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "NPoco.SqlServer": "6.4.1",
@@ -2014,15 +1680,14 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Infrastructure": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Infrastructure": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.PublishedCache.HybridCache": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "G2fTkW8yF1rXBP1t53lSziocNW8w63H8RT2879yEjqG+Hoq7g1KIVxA90Hm8BtuiR8gciTTjkgtm/1mypt780Q==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "cEI5BUMLwWMwvXWn4VDJkwMOtNasVylflIt7iFwQMW6qPp8786apqyczW8AsvjDNJCiPeGGEytqCMjPoQaTZzg==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "K4os.Compression.LZ4": "1.3.8",
@@ -2030,15 +1695,7 @@
           "Markdig": "1.5.1",
           "MessagePack": "3.1.12",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "OpenIddict.Abstractions": "7.7.2",
@@ -2054,30 +1711,21 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Core": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Infrastructure": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Core": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Infrastructure": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Search.Core": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "b/SlhXFQp3JiGxZPPdfYhum0NAnesNuymznkjJIXOWUzydFBJYoZOXH6hxgLwad9X14nFhW4pV8W4fJh6Fjkrg==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "DfRYmpMaJkINnJsJ9S3z/ug+BV3Y7HkYsQP0YReGEMTe+qR+2+aQEAXy1S+EwkNpew9q44j5y/0ZppPPoTNiDA==",
         "dependencies": {
           "HtmlAgilityPack": "1.13.1",
           "MailKit": "4.18.2",
           "Markdig": "1.5.1",
           "MessagePack": "3.1.12",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
           "OpenIddict.Abstractions": "7.7.2",
@@ -2093,15 +1741,14 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Infrastructure": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Infrastructure": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Search.Provider.Examine": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "+I2PAMvsP/xWn8R9K1yFOxbE1LLQRz8RgxOTFf+6xefa3MlWJlmTFoCBryM+CaKz1Hcoyhr50+V2o6ykFwdPag==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "5jsjiPJh6I2wVCnDAE+ppujsAgHZyMEn5lpaEGCavt13fkeB97TCyhntVgml8LCVsNFxP2VCPDtcS0L8gsnbgg==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -2115,15 +1762,7 @@
           "MessagePack": "3.1.12",
           "Microsoft.AspNetCore.OpenApi": "11.0.0",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -2143,19 +1782,17 @@
           "Serilog.Sinks.Map": "2.0.0",
           "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "System.Security.Cryptography.Xml": "11.0.0",
-          "Umbraco.Cms.Api.Common": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Api.Management": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Search.Core": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Web.Common": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Api.Common": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Api.Management": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Search.Core": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Web.Common": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.StaticAssets": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "y6cguFee30/No0yInIspmIswlsNG5umV3b+YQXihVFdC9Xg/xH0umLeGm6l5FcMhIMpxP7heKw+SIg8x9HQDcw==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "hT+Df8xiAPFlebAnkQvoZgCa7vpQsB/fg94nQ3DyjHnFoWPGipR+FzrRPv6V5XIKOLCqPU3VfH7MRXf1nSieew==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -2187,15 +1824,15 @@
           "Serilog.Sinks.Map": "2.0.0",
           "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1",
           "System.Linq.Async": "7.0.1",
-          "Umbraco.Cms.Api.Management": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Web.Website": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Api.Management": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Web.Website": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Targets": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "UEzknhjwb1m6xjIoY9YK2xDFxBJOxEN8dLJpLeKUTxOs/zEhxXd+9ffxBGX+q2Zme+EbVhCa6B6DU6CNUwe4/A==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "TuTyiOsHge3ysoukDxLhWsKIWu0hX2izGcpc8bxET89s29qQS9yM9AiJ/8n77R3M2vIEr7Q6oU6Pe5jx6rZflw==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -2207,15 +1844,7 @@
           "MessagePack": "3.1.12",
           "Microsoft.AspNetCore.OpenApi": "11.0.0",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -2235,18 +1864,16 @@
           "Serilog.Sinks.Map": "2.0.0",
           "Swashbuckle.AspNetCore.SwaggerUI": "10.3.1",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "System.Security.Cryptography.Xml": "11.0.0",
-          "Umbraco.Cms.Api.Delivery": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.Api.Management": "[19.0.0-rc1, 20.0.0)",
-          "Umbraco.Cms.StaticAssets": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Api.Delivery": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.Api.Management": "[19.0.0-rc3, 20.0.0)",
+          "Umbraco.Cms.StaticAssets": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Web.Common": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "isplFXR8OF3PXS8g0ybDJUR7Whok0PKP8/cCJu6V43B/L9l8FqjUW1fZ6G6LHG7qKnd+vda2cmslStQmS0Zvjg==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "8+sxPtNYf/C38LUo/4Wq4NtVHg+Kdpz7ZhqT3/HG8R7kwsV8ofVhWE0wfeM1cbsoxUJdC8Kz4YqjZVELVitagg==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -2275,14 +1902,14 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "Umbraco.Cms.PublishedCache.HybridCache": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.PublishedCache.HybridCache": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
       "Umbraco.Cms.Web.Website": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "G8+CHSrW8ca2O5acs9qzfL2HLUoJ9kKEXFv7nrVFIokgd+fuzFsPnSqDnq6OgDiXXaE/58s9PGTmatnbJMBTkg==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "6F7+QXNmIN6z56vH6VLcj3mSVXRVxWzT477XE4PiJDjxOwKhniXzBkfAHhE21zVVKBzVH7HOtImHmxbyc9Zj6A==",
         "dependencies": {
           "Asp.Versioning.Mvc": "10.2.1",
           "Asp.Versioning.Mvc.ApiExplorer": "10.2.1",
@@ -2293,15 +1920,7 @@
           "Markdig": "1.5.1",
           "MessagePack": "3.1.12",
           "Microsoft.Extensions.Caching.Hybrid": "11.0.0",
-          "Microsoft.Extensions.Caching.Memory": "11.0.0",
-          "Microsoft.Extensions.Configuration.Json": "11.0.0",
-          "Microsoft.Extensions.DependencyInjection": "11.0.0",
           "Microsoft.Extensions.FileProviders.Embedded": "11.0.0",
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Microsoft.Extensions.Http": "11.0.0",
-          "Microsoft.Extensions.Logging": "11.0.0",
-          "Microsoft.Extensions.Options.ConfigurationExtensions": "11.0.0",
-          "Microsoft.Extensions.Options.DataAnnotations": "11.0.0",
           "MiniProfiler.AspNetCore.Mvc": "4.5.4",
           "MiniProfiler.Shared": "4.5.4",
           "NPoco": "6.4.0",
@@ -2319,8 +1938,7 @@
           "Serilog.Sinks.File": "7.0.0",
           "Serilog.Sinks.Map": "2.0.0",
           "System.Linq.Async": "7.0.1",
-          "System.Security.Cryptography.Pkcs": "11.0.0",
-          "Umbraco.Cms.Web.Common": "[19.0.0-rc1, 20.0.0)",
+          "Umbraco.Cms.Web.Common": "[19.0.0-rc3, 20.0.0)",
           "ncrontab": "3.4.0"
         }
       },
@@ -2386,69 +2004,75 @@
       },
       "uSync.BackOffice": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "Vb6BFsXVOKhdZG4IwTYeV+3gmA9swpHAZZVW6YiyOxcgXo3gLwYeg2TF6ZV4xhzKlv6rb4N+pOeSuWjLHoALCQ==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "PGQ3dOi3aKoVRFkXvgTWPa8DYZqShtmUJtQmhEACo7G0UEcuV+kX8mTl7ykmRgE4ydrdeDjwSectkYMETCQx5A==",
         "dependencies": {
-          "uSync.Community.Contrib": "19.0.0-rc1",
-          "uSync.Core": "19.0.0-rc1"
+          "uSync.Community.Contrib": "19.0.0-rc3",
+          "uSync.Core": "19.0.0-rc3",
+          "uSync.FolderChecks": "19.0.0-rc3"
         }
       },
       "uSync.Backoffice.Management.Api": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "QGrCPoWNasjp0VvYZmWAKDEPAvNj06o24u66jPP98Gm92IfFs5UNp2ChIVEDG17uguKudlys2VDB7ppetFQwGg==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "4yPE5Kl9fM02q7RFMGfcPrIddASyRyN0j1FlFjkPvxU5QXraSaxvueRxf9tDfTAYFzsp7e8DXOl92309D6sINA==",
         "dependencies": {
           "Umbraco.Cms.Api.Management": "19.0.0-rc1",
-          "uSync.BackOffice": "19.0.0-rc1"
+          "uSync.BackOffice": "19.0.0-rc3"
         }
       },
       "uSync.Backoffice.Management.Client": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "t5WAN8rCAiOGn5mZo/aCV0NDCOxHmt06KdlbNrvLxEMMLs3NdvA8ODaA6Wccukral+6GylxhXTOmfhJWYSJsfg==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "OphwxEI00NNb+sVCCTa+GNDrm2AtmsYjr9P4Ox3kpYXzpg+hvl0DTDMxk5EcbMgqkys4hHoXUNb57FAap5Dqpg==",
         "dependencies": {
-          "uSync.BackOffice": "19.0.0-rc1"
+          "uSync.BackOffice": "19.0.0-rc3"
         }
       },
       "uSync.BackOffice.Targets": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "qpNMrv7hJpFnlrqEXHjJZM+ycWzytehlsQRUZ9VUsdWZwN1h0TzM5xqRcT9UNroYZCL6C9jjyAsnrH/X8Y5gJQ=="
+        "resolved": "19.0.0-rc3",
+        "contentHash": "zNc9WxJq/ydASknA2k6+LLqzy62j4ucEoDa+xzqOlzAZYqA+uUzIJAzvmlY+75wuzplZrrvAW/HSMFsYnkVamg=="
       },
       "uSync.Community.Contrib": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "oXqtMKlp5V4I4wKseZ+pZpBwpaJzWWZQeS5UHd/eseVlXdXFNATFrWu6MaluToRRTa4r8Xsx9mOc15hi/83fvw==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "QiW/8s+tsHxqiNh66yY+5EbM3DTCBwvs0s0/n2AWcXEH9XmsC1JmYN3z5xPNhG66qeV7jUxNbbElbg27Gjsxfg==",
         "dependencies": {
-          "uSync.Core": "19.0.0-rc1"
+          "uSync.Core": "19.0.0-rc3"
         }
       },
       "uSync.Core": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "NaPa1p/QAQVJTR7DScMk+XuANsphYo8uN3DjekUIvXpjz1nYCfeSBtbMII+PnIaRxTS2aCrgeA5vgM82vdI1ZQ==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "ZcLKCXlPhsZR0OEIKPxHl8JzugtE3wF1g9MdOx/FlGR17Mx5IUTqLwpwxVDw2vjIigUmvMn2Ejq1/fuhWSgGkg==",
         "dependencies": {
-          "Jumoo.Json": "19.0.0-rc1",
+          "Jumoo.Json": "19.0.0-rc2",
           "Umbraco.Cms.Api.Management": "19.0.0-rc1",
           "Umbraco.Cms.Web.Website": "19.0.0-rc1"
         }
       },
+      "uSync.FolderChecks": {
+        "type": "Transitive",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "6khO8R0VymiRrp9MuH8m9eqTXV/baG9OzLcUZZ/o4CPyJVA4YwAHvJOb1FRhYCikokyVN6ciLUUU9YGR5Eq+5Q=="
+      },
       "uSync.History": {
         "type": "Transitive",
-        "resolved": "19.0.0-rc1",
-        "contentHash": "1vGud2pykwa9mWZn114uOK9yofX082Y9y+dNV29wBSXIkmpnKZkcmzL4gd+K5HZQBbzqDiUBMYF9DYYxqiKhCw==",
+        "resolved": "19.0.0-rc3",
+        "contentHash": "ZI55v8gXB/Mg694e4xwBH0vNZW5sxR4xcoV6PhzdRqRdDrWO1DO08e7ksperkHI8TJPpUpfgvzprA2vBfYB0QQ==",
         "dependencies": {
-          "uSync.BackOffice": "19.0.0-rc1",
-          "uSync.Backoffice.Management.Api": "19.0.0-rc1"
+          "uSync.BackOffice": "19.0.0-rc3",
+          "uSync.Backoffice.Management.Api": "19.0.0-rc3"
         }
       },
       "usync.forms": {
         "type": "Project",
         "dependencies": {
-          "Umbraco.Cms.Api.Management": "[19.0.0-rc1, )",
-          "Umbraco.Cms.Web.Website": "[19.0.0-rc1, )",
+          "Umbraco.Cms.Api.Management": "[19.0.0-rc3, )",
+          "Umbraco.Cms.Web.Website": "[19.0.0-rc3, )",
           "Umbraco.Forms": "[19.0.0-rc1, )",
-          "uSync.Backoffice": "[19.0.0-rc1, )"
+          "uSync.Backoffice": "[19.0.0-rc3, )"
         }
       }
     }
