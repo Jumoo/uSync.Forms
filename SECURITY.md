@@ -12,7 +12,6 @@ life, and nothing after that.
 | 19.x | `v19/main` | June 2027 | December 2027 |
 | 18.x | `v18/main` | December 2026 | June 2027 |
 | 17.x | `v17/main` | November 2027 | November 2028 |
-| 13.x | `v13/main` | December 2025 | December 2026 |
 | Older | — | Ended | Ended |
 
 Security fixes are free for every version inside its support period, and never need an
