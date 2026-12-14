@@ -1,5 +1,8 @@
 ## uSync.FormsEdition (Umbraco v10+)
 
+[![uSync.Forms versions](https://releases.jumoo.co.uk/badges/versions/uSync.Forms.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.Forms)
+[![uSync.Forms downloads](https://releases.jumoo.co.uk/badges/downloads/uSync.Forms.svg)](https://www.nuget.org/packages/uSync.Forms)
+
 Synchronize Umbraco forms between umbraco installations as part of uSync 10+
 
 ```
